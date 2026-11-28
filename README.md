@@ -1,5 +1,4 @@
 Hi, I'm Ayooluwa Isaac 👋
-Hi, I'm Ayooluwa Isaac 👋
 
 Technology Solutions Developer | Software Development | Data Automation | ICT Education
 
