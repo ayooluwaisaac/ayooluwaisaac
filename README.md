@@ -1,36 +1,48 @@
 Hi, I'm Ayooluwa Isaac 👋
+Hi, I'm Ayooluwa Isaac 👋
 
-Software Developer | Web Development | Technology Solutions
+Technology Solutions Developer | Software Development | Data Automation | ICT Education
 
-I'm an aspiring software developer passionate about building practical digital solutions that solve real-world problems.
+I'm passionate about using technology to solve practical problems for schools, businesses, and individuals.
 
-My interests include web development, software engineering, educational technology, and business automation.
+Through Jourye ICT Solutions, I explore and develop technology-driven solutions that simplify processes, improve productivity, and make digital tools more accessible.
 
-I'm continuously learning, experimenting, and developing projects that turn ideas into useful applications.
+My interests span data automation, web application development, educational technology, and digital skills education.
 
-🚀 What I'm Working On
+🚀 What I Do & Explore
 
-- 🏫 Building Jourye School Platform, a multi-school platform using Next.js.
-- 💻 Developing my skills in JavaScript and modern web technologies.
-- 📊 Exploring Excel automation and data-driven solutions.
-- 🌱 Improving my software development and problem-solving skills.
+- 📊 Data Solutions: Excel, Google Sheets, reporting, and records management automation.
+- 💻 Software Development: Building websites and web applications with modern technologies.
+- 🏫 Educational Technology: Exploring digital solutions that improve school administration and learning.
+- 🎓 ICT Education: Supporting computer literacy and digital skills development.
 
 🛠️ Technologies & Tools
 
 - Languages: JavaScript, HTML, CSS
-- Frameworks & Libraries: React, Next.js, Tailwind CSS
-- Tools: Git, GitHub, VS Code
-- Other Interests: Excel Automation, Educational Technology
+- Frameworks: React, Next.js
+- Styling: Tailwind CSS
+- Data Tools: Microsoft Excel, Google Sheets
+- Development Tools: Git, GitHub, VS Code
 
-🎯 Current Learning Goals
+🔭 Current Projects
 
-- Strengthening my JavaScript programming skills.
-- Building responsive and accessible web applications.
-- Understanding software architecture and development best practices.
-- Creating useful digital solutions for schools and businesses.
+- Jourye School Platform: Developing a multi-school web platform using Next.js.
+- School Fee Management Solutions: Building spreadsheet-based tools for school financial records and reporting.
+- Jourye Typing Academy: Exploring interactive typing education applications.
+
+🌱 Currently Learning
+
+- JavaScript and modern web development.
+- React and Next.js application development.
+- Software architecture and development best practices.
+- Building practical and scalable digital solutions.
+
+🎯 My Mission
+
+To build useful technology solutions that help schools and businesses work smarter, manage information better, and embrace innovation.
 
 🤝 Let's Connect
 
-I'm interested in learning, collaborating, sharing ideas, and connecting with other developers.
+I'm open to learning opportunities, collaborations, and meaningful technology projects.
 
 Thanks for visiting my GitHub profile!
